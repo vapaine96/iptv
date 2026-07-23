@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1,CANAL 13
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?did=h3cl827714865eb69e6aea87ddfabeb51bf451ebb1142&ndvc=1
+#EXTINF:-1,MEGA
+https://cl-a3-p-e-av11.cdn.mdstrm.com/live-stream-gdai/53d2c1a32640614e62a0e000/linear/hls/pa/event/TdvXGBreTYyJZiwX63BRIA/stream/53c0c896-b09f-40e2-aae0-a5ba6d7bc227:MRN2/master.m3u8?aid=53bc2bcae41e2d9c662e1ba7&uid=tcwBHCKX0e7fRU3Gn4uHVsGi645U1jCF&sid=gQdsIJ2LBZZfOQvOAQziepSTRLPMR7lN&pid=QTuwYHxtin65WyDuP4z3IU32QOAS9KUY&pid_dvr=95eODwnPPnrazeP48mUk17mFQBXtZbHy&ref=https%3A%2F%2Fwww.mega.cl%2F&without_cookies=false&listenerid=&dnt=true&access_token=9buc7Yt8AZjq7rtt5Tfhr9iAX0GGM9Ryl7vaeE6t5yU6TSYZ6yOduc58UcryJJ8ffO9R5MPgcL2&CMCD=cid%3D%2253d2c1a32640614e62a0e000%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22QTuwYHxtin65WyDuP4z3IU32QOAS9KUY%22%2Csu&adInsertionGoogleStreamId=53c0c896-b09f-40e2-aae0-a5ba6d7bc227%3AMRN2&es=cl-a3-p-e-av11.cdn.mdstrm.com&ote=1784922261670&ot=8qsJVuV-00g-KoHyPpE2yQ&proto=https&pz=cl
+#EXTINF:-1,UFRO
+https://mdstrm.com/live-stream-playlist/580a80b827de0ae2086ea6d8.m3u8?uid=tcwBHCKX0e7fRU3Gn4uHVsGi645U1jCF&sid=gQdsIJ2LBZZfOQvOAQziepSTRLPMR7lN&pid=yrTCHWaYwHOxJY1yh07oQvORpVgTUSa8&pid_dvr=MjtK69WiMoe9Zc9SkqdNeeLmvguei0XC&an=screen&at=web-app&av=v7.0.81&ref=https%3A%2F%2Fwww.ufromedios.cl%2F&res=648x335&without_cookies=false&listenerid=&dnt=true&CMCD=cid%3D%22580a80b827de0ae2086ea6d8%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22yrTCHWaYwHOxJY1yh07oQvORpVgTUSa8%22%2Csu
+#EXTINF:-1,TVN
+https://cl-a3-p-e-uy6.cdn.mdstrm.com/live-stream-gdai/57a498c4d7b86d600e5461cb/linear/hls/pa/event/-4KOuBUDTUaXhzNVqMNjsQ/stream/d74f584f-2843-4100-9aac-b15af69deb18:CHS/master.m3u8?aid=51c2f628b440bd797900051f&dnt=true&access_token=CCR2RTiJP0KXbnsKNQSOwuOFjTfevb7jvyOKWaQpurYGiiDwW9hFOoQlhuR18O7Qu2IS8wUaQqw&uid=tcwBHCKX0e7fRU3Gn4uHVsGi645U1jCF&sid=gQdsIJ2LBZZfOQvOAQziepSTRLPMR7lN&pid=Km5K0836bQ4MsUv2bQFCmKK1tRFLSK5U&ref=mdstrm.com&ext_pb=0&CMCD=cid%3D%2257a498c4d7b86d600e5461cb%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22Km5K0836bQ4MsUv2bQFCmKK1tRFLSK5U%22%2Csu&adInsertionGoogleStreamId=d74f584f-2843-4100-9aac-b15af69deb18%3ACHS&es=cl-a3-p-e-uy6.cdn.mdstrm.com&ote=1784922451620&ot=ZUu4vfKac1QF8cJ2LB_qJQ&proto=https&pz=cl
+#EXTINF:-1,MICHAEL JACKSON
+https://s10.vimeos.net/hls2/02/00010/85qzksqyf42k_,n,h,.urlset/master.m3u8?t=P1FA7gWWFZ-Y3eamBkefdsybblxnjgOCTYoVV1qjgjs&s=1784836090&e=43200&v=300551483&i=0.0&sp=0&fr=85qzksqyf42k&r=e
+#EXTINF:-1,ZONA DE RIESGO
+https://s9.vimeos.net/hls2/03/00011/7bu7bonsm2o8_,n,h,.urlset/master.m3u8?t=pO05NeC0dIDiNt-bkOPB2KZXBzbU3FVjMwICb3CEEJo&s=1784836145&e=43200&v=300552299&i=0.3&sp=0&fr=7bu7bonsm2o8&r=e
+#EXTINF:-1,EL DIABLO VISTE A LA MODA 2
+https://s9.vimeos.net/hls2/02/00011/hc5o8aypkyon_,n,h,.urlset/master.m3u8?t=_bxas9oa45BvAN3MQucYhDNYWvTJMJ95xQQnLk0fRWo&s=1784836298&e=43200&v=300554297&i=0.0&sp=0&fr=hc5o8aypkyon&r=e
+#EXTINF:-1,HERMANITO
+https://s9.vimeos.net/hls2/02/00011/hc5o8aypkyon_,n,h,.urlset/master.m3u8?t=_bxas9oa45BvAN3MQucYhDNYWvTJMJ95xQQnLk0fRWo&s=1784836298&e=43200&v=300554297&i=0.0&sp=0&fr=hc5o8aypkyon&r=e
+#EXTINF:-1,DS SPORT
+https://cxm6.futbolonlinehd.com/dsports/mono.m3u8?token=0bddb027e9ae255cd67b245d23640276033c8d5c-fd-1784853452-1784835452
+#EXTINF:-1,DS SPORT 2
+https://cxm1.futbolonlinehd.com/dsports/mono.m3u8?token=2d5b89c298e87b096b703f5920da749a2e1165a5-a5-1784853480-1784835480
